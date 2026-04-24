@@ -1,0 +1,2 @@
+node_modules/    ← too big (100MB+), ignored
+.env             ← has secret keys, ignored
